@@ -3,7 +3,7 @@
 [#1](/dipendra-n/BlankRepo/issues/1)
 
 
-- [ x ] check
+
 - [ ] check
 
 
