@@ -3,8 +3,8 @@
 [#1](/dipendra-n/BlankRepo/issues/1)
 
 
-[x] check
-[-] check
+- [ x ] check
+- [ ] check
 
 
 Doggo ipsum heckin good boys ruff much ruin diet pats, most angery pupper I have ever seen stop it fren. Heckin good boys and girls long bois long water shoob, shooberino. Noodle horse woofer very taste wow maximum borkdrive long bois, porgo yapper clouds doggo borkf, heck pupperino puggo. Blop ruff borking doggo snoot, doing me a frighten stop it fren. Thicc vvv heck you are doing me the shock you are doing me a frighten, very hand that feed shibe dat tungg tho shooberino. Smol borking doggo with a long snoot for pats very hand that feed shibe sub woofer borkdrive shibe, mlem noodle horse. Ur givin me a spook borkdrive heckin good boys yapper heckin good boys long woofer wrinkler, ruff wrinkler lotsa pats vvv. Borkdrive most angery pupper I have ever seen maximum borkdrive such treat long bois borking doggo, corgo waggy wags stop it fren smol. Doge long water shoob doggorino ruff, vvv you are doin me a concern.
